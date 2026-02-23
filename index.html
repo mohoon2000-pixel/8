@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oneScroll</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/fullpage.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="css/basic.css">
+  <script src="js/fullpage.js"></script>
+  <script src="js/js.js" defer></script>
+</head>
+<body>
+  <div id="header_wrap">
+    <header>
+      <h1 class="logo">mohoon's Web Portfolio</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#1" data-menuanchor="home">HOME</a></li>
+          <li><a href="#2" data-menuanchor="aboutme">ABOUT ME</a></li>
+          <li><a href="#3" data-menuanchor="skills">SKILLS</a></li>
+          <li><a href="#4" data-menuanchor="portfolio">PORTFOLIO</a></li>
+          <li><a href="#5" data-menuanchor="photogallery">PHOTO GALLERY</a></li>
+          <li><a href="#6" data-menuanchor="contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </header>
+  </div>
+
+  <div id="fullpage">
+    <section class="section">
+       <video class="overlay-video" loop muted="true" playsinline data-autoplay>
+            <source src="video/1.mp4" type="video/mp4"></source>
+        </video>
+      <div class="container layer intro">
+        <h1>mohoon's Web Portfolio</h1>
+        <p class="fi">항상 고객 친화적이고 사용자를 생각하는 ui를 제작하는 웹 개발자<br> 윤모훈 입니다. </p>
+      </div>
+
+    </section>
+    <section class="section">
+      <div class="slide">
+        <div class="container">
+          <h1 class="animate__animated animate__backInDown">section 2 - ABOUT ME</h1>
+        </div>        
+      </div>
+      <div class="slide">
+        <h1>section 2 -2</h1> 
+      </div>
+      <div class="slide">
+        <video class="overlay-video" loop muted="true" playsinline data-autoplay>
+            <source src="video/2.mp4" type="video/mp4"></source>
+        </video>
+        <div class="container layer">
+          <h1>section 2 -3</h1>
+        </div>        
+      </div>                   
+    </section>
+    <section class="section">
+      <iframe class="overlay-youtube" src="https://www.youtube.com/embed/hOgVAYpHPCc?si=eAodli6Fk0Mw16U6&autoplay=1&mute=1&controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="layer">
+        <h1>section 3 - SKILLS</h1>        
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h1>section 4 - PORTFOLIO</h1>        
+      </div>
+    </section>
+    <section class="section">   
+      <iframe class="overlay-youtube" src="https://www.youtube.com/embed/CgCVZdcKcqY?si=vZB7Sp5-kPk-ORTk&autoplay=1&mute=1&controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      
+      <div class="container layer">
+        <h1>section 5 - PHOTO GALLERY</h1>  
+        <p class="fi"></p>      
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h1>section 6 - CONTACT</h1>        
+      </div>
+    </section>
+  </div>
+</body>
+</html>
